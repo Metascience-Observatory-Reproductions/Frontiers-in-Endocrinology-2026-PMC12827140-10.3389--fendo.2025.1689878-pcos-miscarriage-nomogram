@@ -1,0 +1,34 @@
+A. seed-42 normals from the seed, positions 0-19,999
+   Total_Cholesterol_mmol_L   rows 1-100    best |r| 0.393 at position 3082
+   Total_Cholesterol_mmol_L   rows 101-150  best |r| 0.579 at position 19605
+   Triglycerides_mmol_L       rows 1-100    best |r| 0.405 at position 16862
+   Triglycerides_mmol_L       rows 101-150  best |r| 0.652 at position 8548
+B. after replay.py's draws, 0 word(s) skipped: per-group correlation, positions 0-5,999
+   normal   Total_Cholesterol_mmol_L   rows 1-100    best |r| 0.373 at position 5088
+   normal   Total_Cholesterol_mmol_L   rows 101-150  best |r| 0.601 at position 4802
+   normal   Triglycerides_mmol_L       rows 1-100    best |r| 0.343 at position 5768
+   normal   Triglycerides_mmol_L       rows 101-150  best |r| 0.530 at position 2960
+   uniform  Total_Cholesterol_mmol_L   rows 1-100    best |r| 0.367 at position 167
+   uniform  Total_Cholesterol_mmol_L   rows 101-150  best |r| 0.507 at position 3065
+   uniform  Triglycerides_mmol_L       rows 1-100    best |r| 0.360 at position 4363
+   uniform  Triglycerides_mmol_L       rows 101-150  best |r| 0.484 at position 5055
+C. after replay.py's draws, 0 word(s) skipped: other columns + one draw per row, start 0-2,999
+   normal   Total_Cholesterol_mmol_L   best R^2 0.264 at start 1967
+   normal   Triglycerides_mmol_L       best R^2 0.220 at start 1528
+   uniform  Total_Cholesterol_mmol_L   best R^2 0.270 at start 863
+   uniform  Triglycerides_mmol_L       best R^2 0.212 at start 2101
+B. after replay.py's draws, 1 word(s) skipped: per-group correlation, positions 0-5,999
+   normal   Total_Cholesterol_mmol_L   rows 1-100    best |r| 0.360 at position 5331
+   normal   Total_Cholesterol_mmol_L   rows 101-150  best |r| 0.521 at position 1885
+   normal   Triglycerides_mmol_L       rows 1-100    best |r| 0.403 at position 182
+   normal   Triglycerides_mmol_L       rows 101-150  best |r| 0.526 at position 5697
+   uniform  Total_Cholesterol_mmol_L   rows 1-100    best |r| 0.406 at position 5259
+   uniform  Total_Cholesterol_mmol_L   rows 101-150  best |r| 0.524 at position 5724
+   uniform  Triglycerides_mmol_L       rows 1-100    best |r| 0.373 at position 2646
+   uniform  Triglycerides_mmol_L       rows 101-150  best |r| 0.507 at position 5124
+C. after replay.py's draws, 1 word(s) skipped: other columns + one draw per row, start 0-2,999
+   normal   Total_Cholesterol_mmol_L   best R^2 0.267 at start 492
+   normal   Triglycerides_mmol_L       best R^2 0.242 at start 182
+   uniform  Total_Cholesterol_mmol_L   best R^2 0.268 at start 1009
+   uniform  Triglycerides_mmol_L       best R^2 0.222 at start 2021
+Largest |r| or R^2 over all searches: 0.652 (no recipe found for either column)
