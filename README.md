@@ -115,8 +115,9 @@ What the article says about these values:
 - Data availability statement: "The original contributions presented in the study are included in
   the article/Supplementary Material."
 
-The only random procedure the article names is "bootstrap resampling with 1000 repetitions" for
-internal validation. It does not say that any values were simulated.
+The only random procedures the article names are "bootstrap resampling with 1000 repetitions" for
+internal validation and, in a sensitivity analysis, "multiple imputation (20 iterations) for missing
+data <5%". It does not say that any values were simulated.
 
 ## Finding
 
