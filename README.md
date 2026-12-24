@@ -5,8 +5,9 @@
 - Supplementary Table S1 lists 150 patients. Sixteen of its eighteen data columns are reproduced
   exactly, all **2,400 cells**, by one short NumPy program seeded with `np.random.seed(42)`.
 - The ten continuous columns are `np.random.normal(mean, SD, n)` draws, in column order, first
-  for the 100 patients of the successful group and then for the 50 of the failed group. Every mean
-  and SD is the one printed for that group in the article's Table 1. Five yes/no columns are
+  for the 100 patients of the successful group and then for the 50 of the failed group. For
+  eight of them the mean and SD are those printed for that group in the article's Table 1; for BMI
+  and SAS score, Table 1 prints only counts. Five yes/no columns are
   shuffles or rankings that give exactly Table 1's counts. HOMA-IR is computed from the generated
   insulin and glucose.
 - The paper presents the file as "Detailed individual-level data used for model development"
@@ -195,9 +196,11 @@ for i in range(150):
           f"{dd[i]:.3f},{fviii[i]:.2f},{sas[i]:.1f},{ir_flag[i]},{obesity[i]},{sas_flag[i]}")
 ```
 
-- **Distributions.** Each continuous column is a normal draw whose mean and SD are those printed in
-  Table 1 for that group, for example testosterone 31.03 ± 11.54 and 58.75 ± 12.33 ng/mL. SAS
-  score, which Table 1 reports only as counts below and above 40, uses 34 ± 6 and 46 ± 7. Values
+- **Distributions.** Each continuous column is a normal draw. For eight of the ten, the mean and SD
+  are those printed in Table 1 for that group, for example testosterone 31.03 ± 11.54 and
+  58.75 ± 12.33 ng/mL. Table 1 reports BMI only as counts below and above 25, and SAS score only as
+  counts below and above 40; the draws use 24.1 ± 3.2 and 25.8 ± 3.5 (BMI) and 34 ± 6 and 46 ± 7
+  (SAS). Values
   are printed to 2 decimals (glucose and D-dimer 3, SAS 1).
 - **Bounds.** 12 draws fall outside a bound and are printed at it: maternal age 18 (3 cells),
   gestational age 4 and 12 weeks (5), BMI 16 (2), PCOS duration 0.5 years (1), D-dimer 0.05 mg/L
